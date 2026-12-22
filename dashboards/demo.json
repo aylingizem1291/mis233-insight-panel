@@ -1,0 +1,4 @@
+{"uid":"insight-demo","title":"Insight Panel demo","schemaVersion":39,"time":{"from":"now-6h","to":"now"},
+"panels":[{"id":1,"type":"mis233-insight-panel","title":"Random walk","gridPos":{"x":0,"y":0,"w":24,"h":12},
+"datasource":{"type":"grafana-testdata-datasource","uid":"testdata"},
+"targets":[{"refId":"A","scenarioId":"random_walk","datasource":{"type":"grafana-testdata-datasource","uid":"testdata"}}]}]}

@@ -1,0 +1,3 @@
+{"type":"panel","name":"Insight Panel","id":"mis233-insight-panel",
+"info":{"description":"Time series panel with anomaly detection and trend forecast","author":{"name":"MIS 233 student"},"version":"1.0.0","updated":"2026-12-22","logos":{"small":"img/logo.svg","large":"img/logo.svg"}},
+"dependencies":{"grafanaDependency":">=11.0.0","plugins":[]}}
